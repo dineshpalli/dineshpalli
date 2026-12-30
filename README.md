@@ -154,7 +154,13 @@ I believe nothing is as good if you don’t share it. Keep smiling! 😄
 [![GitHub stars](https://img.shields.io/github/stars/dineshpalli?label=Stars&logo=github&style=flat&color=285AA0)](https://github.com/dineshpalli?tab=repositories)
 [My merged pull requests](https://github.com/search?q=is%3Apr+author%3Adineshpalli+is%3Amerged&type=pullrequests)
 
-I built [Telemetry](https://www.dineshpalli.com/#activity) to see my lines changed and contributions across GitHub and Bitbucket for the last 366 days. I called my workout calendar **Push and Pull**. It seemed fitting. 💪
+[![Lines changed across GitHub and Bitbucket over the last 366 days](https://www.dineshpalli.com/api/heatmap/lines.svg)](https://www.dineshpalli.com/#activity)
+
+[![Contributions across GitHub and Bitbucket over the last 366 days](https://www.dineshpalli.com/api/heatmap/contributions.svg)](https://www.dineshpalli.com/?metric=contributions#activity)
+
+[![Push and Pull · My workouts by activity type over the last 366 days](https://www.dineshpalli.com/api/heatmap/push-and-pull.svg)](https://www.dineshpalli.com/?metric=fitness#activity)
+
+<sub>Click a calendar to explore individual days on my website.</sub>
 
 ---
 
