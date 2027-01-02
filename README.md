@@ -1,213 +1,178 @@
-<!-- <p align="center">
-
-<img width= "2475" height="235" src="https://user-images.githubusercontent.com/62892012/210447754-78ce2218-a970-43dd-a115-987700aa330c.png" alt="my banner">
-
-</p> -->
-
-<h1 align="center"> Hello, I am Dinesh Palli. 👋</h1>
-<h2 align="center"> I am a Data Engineer | Python Developer | Published Computational Biologist.</h2>
+<h1 align="center">Hello, I am Dinesh Palli. 👋</h1>
+<h2 align="center">Data Engineer | Python Developer | Computational Biologist</h2>
 
 <p align="center">
-    <img width="400" height="400" src="https://user-images.githubusercontent.com/62892012/210447937-adf29dd9-60e5-40c0-8d00-57d7e39d8d68.png" />
+  <img width="400" height="400" src="https://user-images.githubusercontent.com/62892012/210447937-adf29dd9-60e5-40c0-8d00-57d7e39d8d68.png" alt="Dinesh Palli" />
 </p>
 
-<h3 align="center"> Glad to see you here! <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fdineshpalli%2F&label=Visitors&labelColor=%23ff8a65&countColor=%232ccce4&style=plastic" /> </h3>
+<h3 align="center">Glad to see you here! <img alt="Profile visitors" src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fdineshpalli%2F&amp;label=Visitors&amp;labelColor=%23ff8a65&amp;countColor=%232ccce4&amp;style=plastic" /></h3>
 
-<h3> 📜 About </h3>
+### 📜 About
 
-I am a data science professional with 5+ years of experience in machine learning, business intelligence, and automation. I thrive on turning complex data into actionable insights and compelling stories that drive business growth. My work often involves Python, SQL, and PyTorch, and I'm a passionate open-source contributor with tools recognized with over 300 stars on GitHub.
+I’m a data engineer based in Hamburg, Germany. At **Neue Pressegesellschaft**, I build the pipelines and data models that six German newspaper brands use to understand how people read their articles and subscribe.
 
-* Proven track record in business environments securing 4 partnerships and contributing to a 7.4% increase in market reach.
+If two people share a subscription, should the dashboard count one or two? I model paid subscriptions and shared access separately so our teams can see both numbers.
 
-* Experienced in Biomedical AI, computational biology, developing visualization tools for datasets with >250k rows.
+I started out studying agriculture and plant sciences. During my master’s in Munich, I got hooked on writing Python for biologists. Over the past six years, I’ve worked in biomedical AI, business intelligence and data engineering.
 
-* Skilled in building end-to-end data pipelines, optimizing processes, and creating impactful KPI dashboards.
+[My website](https://www.dineshpalli.com/) · [LinkedIn](https://www.linkedin.com/in/dineshpalli/) · [Email me](mailto:himself@dineshpalli.com)
 
-----
-<h3> 📑 Publications </h3>
+---
 
-[SelfAdapt: Unsupervised Domain Adaptation of Cell Segmentation Models (IEEE, 2025)](https://arxiv.org/abs/2508.11411)
+### 📑 Publications
 
-Co-authored a publication on a novel, label-free method for adapting deep learning models to new data domains without supervision. The method achieved a relative performance improvement of up to 29.6% in AP0.5 over the baseline Cellpose model on the LiveCell dataset.
+**[SelfAdapt: Unsupervised Domain Adaptation of Cell Segmentation Models](https://arxiv.org/abs/2508.11411)** · IEEE, 2025
 
-----
-<h3> 🚀 Recent Projects & Highlights </h3>
+My co-authors and I developed a way to adapt cell segmentation models to unfamiliar microscope images without hand-labelling a new dataset. On LIVECell, our method improved AP₀.₅ by up to **29.6%** relative to Cellpose.
 
-Here are some of the projects I've been working on recently:
+---
 
-* **☁️ End-to-End Azure Data Pipeline**: Designed and built a complete data engineering project, migrating data from an on-premises SQL Server to an Azure-based medallion architecture using Azure Data Factory, Databricks (PySpark), and Synapse Analytics, with insights delivered via Power BI. Check out the repo!
+### 🚀 Recent Projects & Highlights
 
-* **📝 Cloud Resume Challenge**: Deployed a full-stack, serverless web application on Microsoft Azure featuring a CI/CD pipeline with GitHub Actions, Infrastructure as Code with Terraform, a Python-based API, and a NoSQL database. Visit the website or see the code.
+- **[E-commerce analytics pipeline](https://github.com/dineshpalli/ecommerce-analytics-pipeline)** — I generated shopping events, validated them with Pydantic and built a [conversion funnel in dbt](https://github.com/dineshpalli/ecommerce-analytics-pipeline/blob/main/dbt_project/models/marts/fct_funnel.sql). One [SQL test](https://github.com/dineshpalli/ecommerce-analytics-pipeline/blob/main/dbt_project/tests/test_funnel_integrity.sql) flags days when more people bought something than reached checkout.
+- **[Cloud Resume Challenge](https://github.com/dineshpalli/cloudresumechallenge-azure)** — I originally built [my website](https://www.dineshpalli.com/) on Azure using Python Functions, Cosmos DB and Terraform. It now runs on Cloudflare Pages. I use Workers and D1 for the visitor counter and activity calendars.
+- **[Squidpy](https://github.com/scverse/squidpy)** — I wrote Python readers for Visium, Vizgen and NanoString so researchers could analyse data from different imaging platforms in one notebook. Here are my [Visium contribution](https://github.com/scverse/squidpy/pull/468) and [NanoString image fix](https://github.com/scverse/squidpy/pull/546).
+- **End-to-end Azure data pipeline** — I moved data from an on-premises SQL Server through Azure Data Factory and Databricks, transformed it with PySpark and used Synapse Analytics to serve the results to Power BI.
+- **Advanced SQL challenges** — I completed LeetCode’s SQL 50 and StrataScratch’s Advanced SQL 25, working through joins, window functions and query optimisation.
 
-* **💻 Advanced SQL Challenges**: Completed both the LeetCode Top SQL 50 and StrataScratch Advanced SQL 25 challenges, sharpening my skills in window functions, complex joins, and query optimization.
+---
 
-----
-<h3> 📍 Work Experience </h3>
+### 📍 Work Experience
 
-**Data Engineer | Neue Pressegesellschaft (Oct 2025 — Present)**
+**Data Engineer | Neue Pressegesellschaft mbH & Co. KG (Oct 2025 — Present)**
 
-* I'm currently a Data Engineer at NPG Digital, where I build and manage our data ecosystem. My role spans the entire data lifecycle - from designing, building robust ETL data pipelines to conducting deep-dive analytics and applying data science methodologies.
+- I moved publisher-specific rules into dbt seed files and wrote macros that read them across 49+ models. That let me onboard three more newspaper brands without copying the models for each one.
+- I connected 21 sources to BigQuery with Airbyte and scheduled the loads in Airflow. I also wrote a custom connector that requests reports from Apple’s App Store Connect API and collects them when they’re ready.
+- I built 17 of our 40 Snowplow event tables. I partitioned them by date and limited how much history each run reprocesses to keep BigQuery costs predictable.
+- I wrote 211+ dbt tests that helped us improve article tracking coverage from roughly 1% to over 80%. I also set up 14 monitoring policies in OpenTofu, including alerts when we reach 50%, 80% and 100% of our daily scan quota.
+- I work with product and marketing teams to define subscription and engagement metrics and build dashboards in Lightdash and Looker Studio.
+- I also worked on our AI coding platform. I fixed bugs that marked interrupted runs as successful, tuned how many jobs could run at once and reviewed generated changes before release.
 
 **Sales Manager | seedalive GmbH (Aug 2025 — Oct 2025)**
 
-* Led international business development initiatives in India, establishing strategic partnerships and expanding market presence through targeted client acquisition campaigns
-
-* Conducted comprehensive market analysis of India's seed industry, identifying high-potential strategic partners and compiling critical market intelligence on sector trends, competitive landscape, and growth opportunities
-
-* Developed and deployed interactive Power BI dashboards to visualize market research findings, enabling data-driven decision making and strategic planning for Indian market penetration
-
-* Architected and deployed server infrastructure solutions, ensuring seamless technical implementation and optimal system performance for client operations
-
-* Delivered comprehensive training programs to client personnel, including students and staff members, enabling successful execution of experimental protocols and enhancing operational capabilities
-
-* Led end-to-end project management of international business trips and corporate events, coordinating logistics, stakeholder engagement, and strategic planning to maximize ROI and client satisfaction
+- I led our market entry into India, evaluated over 20 potential partners and signed our first three clients there. I also handled deployment and on-site training.
 
 **Barista & Store Operations | Copenhagen Coffee Lab (May 2025 — Jul 2025)**
 
-* Handled all-round store duties including expert wide variety of coffee preparation (Yes! Ofc with latte art! ☕🎨), customer service, billing, point-of-sale (POS) system, and inventory management
-
-* Ensured smooth daily operations, from store opening and closing to maintaining cleanliness, coordinated and organized food storage, supply logistics across multiple branches
+- I made coffee, served customers and helped run the shop, from opening up in the morning to coordinating supplies across branches. And yes, I can make latte art! ☕
 
 **Business Intelligence Working Student | Olympus Europa EMEA (Feb 2024 — Feb 2025)**
 
-* Reduced processing time by 37.48% by digitizing operational processes with Microsoft Power Apps
+- I built a Python pipeline that brought together database and ERP records for regulatory reporting, and automated KPI dashboards in Power BI.
+- I digitised operational workflows with Microsoft Power Apps, reducing processing time by 37.48%.
 
-* Engineered an end-to-end data pipeline in Python for ETL, automated regulatory reporting, and database management
+**Machine Learning Working Student | Charité – Universitätsmedizin Berlin (Dec 2022 — Feb 2024)**
 
-* Automated KPI dashboards using Power BI, data modeling, and statistical analysis
+- I trained deep learning models for cell segmentation, tracked experiments with Weights & Biases and built a visualisation tool for single-cell data.
 
-**Machine Learning Working Student | Charite – University Medicine (Dec 2022 — Feb 2024)**
+**Biomedical AI · [Master’s thesis](https://github.com/dineshpalli/masterthesis) | Helmholtz AI (Feb 2023 — Aug 2023)**
 
-* Engineered and published a machine learning model for cell segmentation
+- I combined scDINO image embeddings with Neighbourhood Components Analysis to group similar cells. Across three datasets with 22,000+ labelled images, I improved cluster purity by 26.31%.
 
-* Developed a visualization tool for large-scale single-cell datasets, improving data comprehension
+**Open-Source Developer | Helmholtz AI (Nov 2021 — Jul 2022)**
 
-* Automated code quality checks and enforced coding standards to enhance codebase stability
+- I contributed data readers and tutorials to Squidpy, working with datasets of more than 250,000 rows. I also contributed to [PolarityJam](https://polarityjam.readthedocs.io/en/latest/), a Python tool for analysing cells in microscopy images.
 
-**Biomedical AI – Master Thesis | Helmholtz AI (Feb 2023 — Aug 2023)**
+**Teaching**
 
-* Increased clustering purity of high-dimensional cytometry data by 26.31% by implementing Neighborhood Component Analysis (NCA)
+I tutored 72 students in machine learning for image analysis at Hasso Plattner Institute and 28 students in single-cell RNA sequencing analysis with Scanpy at Helmholtz AI.
 
-* Developed a comprehensive analysis pipeline for high-dimensional biological image data, enabling visualization across datasets with over 22,000 labeled images
+---
 
-**Open-Source Developer | Helmholtz AI (2021 — 22)**
+### ⚽ Hobbies & Interests
 
-* Built ETL functions processing 250k+ rows, adopted by 1000+ biologists
+When I’m not busy being a full-time nerd, I’m probably [working out](https://www.strava.com/athletes/101566949), playing badminton, trying a new recipe or halfway through a [book](https://www.goodreads.com/dineshpalli). I also enjoy backpacking, skating, swimming and [writing on Quora](https://www.quora.com/profile/Dinesh-Palli).
 
-<p>I am a part of the open-source community, where I contributed to the development of SquidPy and SquidPy notebooks, tools for the analysis and visualization of spatial molecular data <a href="https://github.com/scverse/squidpy/blob/main/squidpy/read/_read.py" target="_blank" rel="noopener noreferrer">click_here</a>. I contributed to the development of <a href="https://polarityjam.readthedocs.io/en/latest/" target="_blank" rel="noopener noreferrer">PolarityJam</a>, a tool designed for extracting, analyzing, and visualizing cellular data from images. I have experience using PyTorch, Numpy, Pandas, Linux and HPC.</p>
+I believe nothing is as good if you don’t share it. Keep smiling! 😄
 
-<p>I tutored the courses <a href="https://hpi.de/studium/im-studium/lehrveranstaltungen/digital-health-ma/lehrveranstaltung/sose-23-3796-machine-learning-for-image-analysis.html" target="_blank" rel="noopener noreferrer"> "Machine Learning in Image Analysis</a>" course at Hasso Plattner Institute for 72 students and "Introduction to Single-Cell RNA Sequencing Data Analysis with ScanPy” at the Helmholtz AI for 28 students.</p>
-
-<!-- <p>Additionally, I enjoy hands-on work in the lab. </p> -->
-
-----
-<h3> ⚽ Hobbies & Interests </h3>
-
-<p> When I'm not busy being a full-time nerd, I’m probably off on a different kind of adventure. You can find me backpacking through the wilderness, trying out new gourmet recipes in the kitchen, or devouring the pages of a good book. I also enjoy staying active through working out, badminton, skating, and swimming. I love learning new things and believe in being a jack-of-all-trades—always curious and ready for the next challenge.</p>
-
-<p> I may not have any superpowers, but I pride myself on being a kind and honest person. It's my own personal version of a cape and tights (and definitely easier to wash 😅). I believe nothing is as good if you don't share it. Keep smiling!
-</p>
-
-----
+---
 
 ### 💼 Technical Skills
-<!-- Core Programming & Data -->
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
-![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](#)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)
-![Microsoft SQL Server](https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff)
 
-<!-- Machine Learning / AI -->
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?logo=TensorFlow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000)
+**Data engineering**
 
-<!-- Visualization & BI -->
-![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&logoColor=fff)
-![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-F1C912?logo=power-bi&logoColor=fff)
-![Tableau](https://custom-icon-badges.demolab.com/badge/Tableau-0176D3?logo=tableau&logoColor=fff)
+![Airbyte](https://img.shields.io/badge/Airbyte-5145CD?style=flat&logo=airbyte&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-016D77?style=flat&logo=apacheairflow&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-275DB3?style=flat&logo=googlebigquery&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-BF4228?style=flat)
+![Snowplow](https://img.shields.io/badge/Snowplow-6235A5?style=flat)
+![Databricks](https://img.shields.io/badge/Databricks-B92E20?style=flat&logo=databricks&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-9C370F?style=flat&logo=apachespark&logoColor=white)
 
-<!-- Cloud & DevOps -->
-![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?logo=aws&logoColor=white)
-![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?logo=msazure&logoColor=white)
-![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7?logo=azure-devops-white&logoColor=fff)
-![Azure Functions](https://custom-icon-badges.demolab.com/badge/Azure%20Functions-0078D7?logo=azure-functions&logoColor=fff)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=fff)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=fff)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff)
+**Languages & databases**
 
-<!-- CI/CD & Testing -->
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white)
-![Bitbucket Pipelines](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?logo=bitbucket&logoColor=white)
-![Codecov](https://img.shields.io/badge/Codecov-F01F7A?logo=codecov&logoColor=fff)
-![ETL](https://custom-icon-badges.demolab.com/badge/ETL-9370DB?logo=etl-logo&logoColor=fff)
+![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-385B75?style=flat)
+![Bash](https://img.shields.io/badge/Bash-38444C?style=flat&logo=gnubash&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=111827)
+![MySQL](https://img.shields.io/badge/MySQL-246387?style=flat&logo=mysql&logoColor=white)
+![SQL Server](https://custom-icon-badges.demolab.com/badge/SQL%20Server-A82626?style=flat&logo=mssqlserver-white&logoColor=white)
 
-<!-- IDEs & Development -->
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=fff)
-![PyCharm](https://img.shields.io/badge/PyCharm-000?logo=pycharm&logoColor=fff)
-![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/Sublime%20Text-%23575757.svg?logo=sublime-text&logoColor=important)
+**Analytics & reporting**
 
-<!-- Version Control -->
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?logo=bitbucket&logoColor=fff)
+![Lightdash](https://img.shields.io/badge/Lightdash-5937AC?style=flat)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-235CB9?style=flat&logo=looker&logoColor=white)
+![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-F2C811?style=flat&logo=power-bi&logoColor=111827)
+![Tableau](https://custom-icon-badges.demolab.com/badge/Tableau-155681?style=flat&logo=tableau&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-B12B37?style=flat&logo=streamlit&logoColor=white)
+![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-2D6677?style=flat&logo=matplotlib&logoColor=white)
 
-<!-- Documentation & Productivity -->
-![Notion](https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff)
-![Sphinx](https://img.shields.io/badge/Sphinx-000?logo=sphinx&logoColor=fff)
-![ReadMe](https://img.shields.io/badge/ReadMe-018EF5?logo=readme&logoColor=fff)
-![Read the Docs](https://img.shields.io/badge/Read%20the%20Docs-8CA1AF?logo=readthedocs&logoColor=fff)
-![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000?logo=json&logoColor=fff)
-![YAML](https://img.shields.io/badge/YAML-CB171E?logo=yaml&logoColor=fff)
+**Cloud & infrastructure**
 
-<!-- Design & Creative -->
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?logo=adobe%20photoshop&logoColor=white)
-![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?logo=affinity-designer&logoColor=white)
-![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?logo=affinity-photo&logoColor=white)
-![Affinity Publisher](https://img.shields.io/badge/affinitypublisher-red.svg?logo=affinity-publisher&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?&logo=Canva&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-285FB9?style=flat&logo=googlecloud&logoColor=white)
+![Azure](https://custom-icon-badges.demolab.com/badge/Azure-006DC2?style=flat&logo=msazure&logoColor=white)
+![AWS](https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=flat&logo=aws&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-E57818?style=flat&logo=cloudflare&logoColor=111827)
+![Docker](https://img.shields.io/badge/Docker-1766B4?style=flat&logo=docker&logoColor=white)
+![OpenTofu](https://img.shields.io/badge/OpenTofu-FFDA18?style=flat&logo=opentofu&logoColor=111827)
+![Terraform](https://img.shields.io/badge/Terraform-6543BA?style=flat&logo=terraform&logoColor=white)
 
-<!-- OS & Environment -->
-![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)
-![Debian](https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=fff)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)
-![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)
-![Apple Silicon](https://img.shields.io/badge/apple%20silicon-333333?logo=apple&logoColor=white)
-![Microsoft](https://img.shields.io/badge/Microsoft-0078D4?logo=microsoft&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?logo=microsoft-office&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoft-excel&logoColor=white)
-![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?logo=microsoft-word&logoColor=white)
+**Machine learning & scientific computing**
 
-<!-- AI Assistants & Extras -->
-[![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?logo=openai&logoColor=white)](#)
-[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&logoColor=fff)](#)
+![PyTorch](https://img.shields.io/badge/PyTorch-BD3422?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-156F86?style=flat&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-BA4704?style=flat&logo=tensorflow&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-285576?style=flat&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-A94406?style=flat&logo=jupyter&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=111827)
 
-<!-- Social / Communities -->
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](#)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?logo=LeetCode&logoColor=#d16c06)](#)
-[![Quora](https://img.shields.io/badge/Quora-B92B27?logo=quora&logoColor=fff)](#)
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?logo=reddit&logoColor=white)](#)
+**Version control & delivery**
 
-----
+![Git](https://img.shields.io/badge/Git-AE3927?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1765AB?style=flat&logo=githubactions&logoColor=white)
+![Bitbucket Pipelines](https://img.shields.io/badge/Bitbucket%20Pipelines-0052CC?style=flat&logo=bitbucket&logoColor=white)
+![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-006DBB?style=flat&logo=azure-devops-white&logoColor=white)
+![Codecov](https://img.shields.io/badge/Codecov-B41255?style=flat&logo=codecov&logoColor=white)
+
+---
 
 ### 📈 My GitHub Stats
-<!--
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=dineshpalli&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true" />
+[![GitHub followers](https://img.shields.io/github/followers/dineshpalli?label=Followers&logo=github&style=flat&color=286A49)](https://github.com/dineshpalli?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/dineshpalli?label=Stars&logo=github&style=flat&color=285AA0)](https://github.com/dineshpalli?tab=repositories)
+[My merged pull requests](https://github.com/search?q=is%3Apr+author%3Adineshpalli+is%3Amerged&type=pullrequests)
 
--->
+[![Lines changed across GitHub and Bitbucket over the last 366 days](https://www.dineshpalli.com/api/heatmap/lines.svg)](https://www.dineshpalli.com/#activity)
 
-[![Dinesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=dineshpalli&count_private=true&show_icons=true&theme=dracula)](https://github.com/dineshpalli/)
+[![Contributions across GitHub and Bitbucket over the last 366 days](https://www.dineshpalli.com/api/heatmap/contributions.svg)](https://www.dineshpalli.com/?metric=contributions#activity)
 
-----
+[![Push and Pull · My workouts by activity type over the last 366 days](https://www.dineshpalli.com/api/heatmap/push-and-pull.svg)](https://www.dineshpalli.com/?metric=fitness#activity)
+
+<sub>Click a calendar to explore individual days on my website.</sub>
+
+---
 
 ### 🤝 Connect With Me
 
-<a href="https://www.linkedin.com/in/dineshpalli/"><img width="25" height="25" align="left" src="https://github.com/dineshpalli/dineshpalli/blob/main/imagesandicons/LinkedIn_Icon.png" alt="DineshPalli | LinkedIn" width="21px"/></a>     <a href="https://leetcode.com/DineshPalli/"><img width="25" height="25" align="left" src="https://github.com/dineshpalli/dineshpalli/blob/main/imagesandicons/LeetCode_Icon.png" alt="Dinesh_Palli | LeetCode" width="21px"/></a>       <a href="https://www.xing.com/profile/Dinesh_Palli"><img width="25" height="25" align="left" src="https://github.com/dineshpalli/dineshpalli/blob/main/imagesandicons/Xing_Icon.png" alt="Dinesh_Palli | Xing" width="21px"/></a>       <a href="https://x.com/Dinesh_Palli"><img width="25" height="25" align="left" src="https://github.com/dineshpalli/dineshpalli/blob/main/imagesandicons/X_Icon.png" alt="Dinesh_Palli | X" width="21px"/></a>        <a href="https://www.instagram.com/dinesh_palli/"><img width="25" height="25" align="left" src="https://github.com/dineshpalli/dineshpalli/blob/main/imagesandicons/Instagram_Icon.png" alt="Dinesh Palli | Instagram" width="21px"/></a>       <a href="https://www.goodreads.com/dineshpalli"><img width="25" height="25" align="left" src="https://github.com/dineshpalli/dineshpalli/blob/main/imagesandicons/Goodreads_icon.png" alt="Dinesh Palli | Goodreads" width="21px"/></a>     <a href="mailto:kpkdkr@duck.com"><img width="25" height="25" align="left" src="https://github.com/dineshpalli/dineshpalli/blob/main/imagesandicons/Email_Logo.png" alt="Dinesh Palli | Email" width="21px"/></a>
+[![Website](https://img.shields.io/badge/Website-2A526A?style=flat)](https://www.dineshpalli.com/)
+[![Email](https://img.shields.io/badge/Email-404B59?style=flat&logo=maildotru&logoColor=white)](mailto:himself@dineshpalli.com)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/dineshpalli/)
+[![XING](https://img.shields.io/badge/XING-006567?style=flat&logo=xing&logoColor=white)](https://www.xing.com/profile/Dinesh_Palli/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-262626?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/DineshPalli/)
+[![Quora](https://img.shields.io/badge/Quora-A72723?style=flat&logo=quora&logoColor=white)](https://www.quora.com/profile/Dinesh-Palli)
+[![Strava](https://img.shields.io/badge/Strava-CB4000?style=flat&logo=strava&logoColor=white)](https://www.strava.com/athletes/101566949)
+[![Goodreads](https://img.shields.io/badge/Goodreads-664B34?style=flat&logo=goodreads&logoColor=white)](https://www.goodreads.com/dineshpalli)
+[![X](https://img.shields.io/badge/X-14171A?style=flat&logo=x&logoColor=white)](https://x.com/Dinesh_Palli)
+[![Instagram](https://img.shields.io/badge/Instagram-B62C67?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/dinesh_palli/)
